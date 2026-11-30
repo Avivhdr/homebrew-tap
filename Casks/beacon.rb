@@ -1,6 +1,6 @@
 cask "beacon" do
-  version "1.4.0"
-  sha256 "27b074fba38beca4652b86ac9e9d333e2409aa6cb7957fa87cfc29a08ea8b602"
+  version "1.5.0"
+  sha256 "4348085974388dbc9b381613c06dc73ec959eb76a4c25e409e53eabe9d30fe3e"
 
   url "https://github.com/Avivhdr/beacon/releases/download/v#{version}/Beacon-#{version}.dmg"
   name "Beacon"
